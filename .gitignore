@@ -1,0 +1,5 @@
+*.secret
+*.env
+config.yaml
+*.log
+.DS_Store
